@@ -4552,6 +4552,12 @@
 		(uuid "5d2a747c-ec3e-4d7e-9aaf-84ac2d63f190")
 	)
 	(junction
+		(at 246.38 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f0eafe1-e26c-4598-b250-aad189aa383b")
+	)
+	(junction
 		(at 133.35 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4830,6 +4836,16 @@
 			(type default)
 		)
 		(uuid "08d8b4ad-4a64-4f28-87e8-687eeb8b8d09")
+	)
+	(wire
+		(pts
+			(xy 208.28 124.46) (xy 210.82 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a903205-1f10-4d6b-8876-60926ac533d1")
 	)
 	(wire
 		(pts
@@ -5173,6 +5189,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 116.84) (xy 210.82 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bd5e7fa-1d5a-49fa-9f48-d85a04a42bf2")
+	)
+	(wire
+		(pts
 			(xy 44.45 156.21) (xy 44.45 157.48)
 		)
 		(stroke
@@ -5270,6 +5296,16 @@
 			(type default)
 		)
 		(uuid "3237c07b-9b96-43f8-82e2-068d3a0b7c42")
+	)
+	(wire
+		(pts
+			(xy 193.04 152.4) (xy 195.58 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3245b246-3214-4277-9044-66614f0a1df7")
 	)
 	(wire
 		(pts
@@ -5603,6 +5639,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 129.54) (xy 210.82 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "598acb03-ad03-4f31-8fa7-3c815412f39a")
+	)
+	(wire
+		(pts
 			(xy 87.63 96.52) (xy 91.44 96.52)
 		)
 		(stroke
@@ -5610,6 +5656,16 @@
 			(type default)
 		)
 		(uuid "5b7d63a7-e80c-4967-b955-35e2020af633")
+	)
+	(wire
+		(pts
+			(xy 193.04 93.98) (xy 195.58 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cc36d81-8858-4ff7-b4ea-3158a8ee0d28")
 	)
 	(wire
 		(pts
@@ -5650,6 +5706,16 @@
 			(type default)
 		)
 		(uuid "60d7ecd8-9e06-4d93-a291-9f2697825911")
+	)
+	(wire
+		(pts
+			(xy 208.28 114.3) (xy 210.82 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "613806c3-fa72-4267-809b-4c872e77c02b")
 	)
 	(wire
 		(pts
@@ -5783,6 +5849,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 152.4) (xy 210.82 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71311802-5860-4b6f-9de1-9663ac0e7ec1")
+	)
+	(wire
+		(pts
 			(xy 130.81 127) (xy 130.81 115.57)
 		)
 		(stroke
@@ -5850,6 +5926,16 @@
 			(type default)
 		)
 		(uuid "7bb0ffdf-c930-4ef1-a455-0a4eaabd270e")
+	)
+	(wire
+		(pts
+			(xy 251.46 78.74) (xy 251.46 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80855762-01b0-4617-840a-ee2f8ee29e7c")
 	)
 	(wire
 		(pts
@@ -5960,6 +6046,16 @@
 			(type default)
 		)
 		(uuid "92ade2c4-1bd8-4baf-a594-c3b940b21a1d")
+	)
+	(wire
+		(pts
+			(xy 208.28 132.08) (xy 210.82 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96556670-295a-4b0d-973e-72ca50fcc977")
 	)
 	(wire
 		(pts
@@ -6180,6 +6276,16 @@
 			(type default)
 		)
 		(uuid "ab19bfdd-2822-4697-b665-195e541be38e")
+	)
+	(wire
+		(pts
+			(xy 208.28 139.7) (xy 210.82 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab5ec1f4-b925-413a-8510-b91f016d7628")
 	)
 	(wire
 		(pts
@@ -6513,6 +6619,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 72.39) (xy 241.3 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4fb7c3a-27b9-4d6f-9e1d-26426eae121a")
+	)
+	(wire
+		(pts
 			(xy 121.92 97.79) (xy 132.08 97.79)
 		)
 		(stroke
@@ -6613,6 +6729,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 121.92) (xy 210.82 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccda9df6-f58b-4226-99db-d25e71dc7b61")
+	)
+	(wire
+		(pts
 			(xy 137.16 120.65) (xy 137.16 101.6)
 		)
 		(stroke
@@ -6640,6 +6766,16 @@
 			(type default)
 		)
 		(uuid "cf46c082-dd13-47b0-8adc-f66d6593540d")
+	)
+	(wire
+		(pts
+			(xy 193.04 91.44) (xy 195.58 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d07e0932-95f3-432a-83e1-d4c8e73b9e4e")
 	)
 	(wire
 		(pts
@@ -6690,6 +6826,16 @@
 			(type default)
 		)
 		(uuid "d440307c-8b9e-4b76-87c3-5c8861a8c551")
+	)
+	(wire
+		(pts
+			(xy 208.28 137.16) (xy 210.82 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5a11cea-9b91-40fc-ab37-843bdba6985e")
 	)
 	(wire
 		(pts
@@ -6893,6 +7039,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 78.74) (xy 246.38 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebc5186c-41eb-4211-b429-542fec76842c")
+	)
+	(wire
+		(pts
 			(xy 245.11 88.9) (xy 245.11 92.71)
 		)
 		(stroke
@@ -6910,6 +7066,16 @@
 			(type default)
 		)
 		(uuid "ed9adc6d-64b7-4cbf-818d-3beabba3f85f")
+	)
+	(wire
+		(pts
+			(xy 246.38 78.74) (xy 251.46 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eecd7e39-ee14-47bd-bd74-7e1abfd1f8ca")
 	)
 	(wire
 		(pts
@@ -7107,6 +7273,30 @@
 			)
 		)
 	)
+	(global_label "HDMI_TX2_P"
+		(shape input)
+		(at 210.82 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "126a645b-b6b7-45d5-b10a-3fd4a99abcf0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.0537 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "I2S_SD0"
 		(shape input)
 		(at 73.66 83.82 180)
@@ -7168,6 +7358,30 @@
 		(uuid "2506e563-0ab8-40b4-b2d7-8cf6ef415ab8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 273.1928 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "HDMI_TX0_P"
+		(shape input)
+		(at 210.82 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2ba50c70-822b-43cc-a9e7-32dfa255a553")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.0537 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7323,6 +7537,54 @@
 			)
 		)
 	)
+	(global_label "HDMI_SCL"
+		(shape input)
+		(at 210.82 152.4 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "48533412-49f1-4a97-bd2a-d243240ad155")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 222.9371 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "HDMI_CEC"
+		(shape input)
+		(at 193.04 91.44 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4a62c589-b377-4cf9-acfd-fe80a9c448af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.7415 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "DSI0_D0_N"
 		(shape input)
 		(at 193.04 99.06 180)
@@ -7344,6 +7606,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "HDMI_TX2_N"
+		(shape input)
+		(at 210.82 116.84 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "55357ed6-ab29-43ea-ba36-8ccc4285b3dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.1142 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -7440,6 +7726,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "HDMI_TX0_N"
+		(shape input)
+		(at 210.82 132.08 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "66a8b593-3d23-4b46-8788-d9d76c26881b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.1142 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -7707,6 +8017,30 @@
 			)
 		)
 	)
+	(global_label "HDMI_SDA"
+		(shape input)
+		(at 193.04 152.4 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8f4ac205-d6e8-4cd7-af73-5ffae1f4d9b6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.8624 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "SD_VDD"
 		(shape input)
 		(at 130.81 105.41 180)
@@ -7971,6 +8305,30 @@
 			)
 		)
 	)
+	(global_label "HDMI_HPD"
+		(shape input)
+		(at 193.04 93.98 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a644c23b-f73e-4c2b-9d36-dee1073ed4fb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.56 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "CORE_3V3"
 		(shape input)
 		(at 264.16 88.9 0)
@@ -8016,6 +8374,54 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "HDMI_CLK_N"
+		(shape input)
+		(at 210.82 139.7 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c765db9e-92ed-4044-bee0-cfb1941cde58")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.2957 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "HDMI_TX1_P"
+		(shape input)
+		(at 210.82 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c8a23bca-f3f4-4cfc-bd5d-91ad05d14937")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.0537 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -8139,6 +8545,30 @@
 			)
 		)
 	)
+	(global_label "HDMI_TX1_N"
+		(shape input)
+		(at 210.82 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d59f0316-7801-4878-9da8-084608ddb60f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.1142 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "nEXTRST"
 		(shape input)
 		(at 91.44 162.56 0)
@@ -8208,6 +8638,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "HDMI_CLK_P"
+		(shape input)
+		(at 210.82 137.16 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ea530dab-1a32-4ec9-8ef8-469b33b0f413")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.2352 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -14569,84 +15023,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 251.46 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b7899eb6-c86f-45b2-a8bc-bab95e5cb177")
-		(property "Reference" "#PWR091"
-			(at 251.46 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 251.46 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 251.46 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 251.46 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 251.46 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c6356331-fea8-4f52-8e9a-3f663bc655c1")
-		)
-		(instances
-			(project "handheld-gaming-console"
-				(path "/888c448d-6c8e-4815-9453-39981fbb99f0/50a6ba31-fd89-4309-84db-156a4b171ac8"
-					(reference "#PWR091")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 208.28 43.18 90)
 		(unit 1)
 		(body_style 1)
@@ -16101,6 +16477,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 246.38 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e9653821-270c-42b7-8672-f50ac037c6f1")
+		(property "Reference" "#PWR091"
+			(at 246.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 246.38 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 246.38 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "731413f6-661d-4285-b35d-edc28ea266d6")
+		)
+		(instances
+			(project "handheld-gaming-console"
+				(path "/888c448d-6c8e-4815-9453-39981fbb99f0/50a6ba31-fd89-4309-84db-156a4b171ac8"
+					(reference "#PWR091")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 115.57 132.08 90)
 		(unit 1)
@@ -16254,85 +16708,6 @@
 			(project "handheld-gaming-console"
 				(path "/888c448d-6c8e-4815-9453-39981fbb99f0/50a6ba31-fd89-4309-84db-156a4b171ac8"
 					(reference "#PWR075")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 241.3 72.39 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f46d2a9a-cde6-4557-8248-a0812031be48")
-		(property "Reference" "#PWR092"
-			(at 234.95 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 237.49 72.3899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 241.3 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 241.3 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 241.3 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "19af7cd5-6a90-4876-bdd6-79996aa203a9")
-		)
-		(instances
-			(project "handheld-gaming-console"
-				(path "/888c448d-6c8e-4815-9453-39981fbb99f0/50a6ba31-fd89-4309-84db-156a4b171ac8"
-					(reference "#PWR092")
 					(unit 1)
 				)
 			)
