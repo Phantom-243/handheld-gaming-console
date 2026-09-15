@@ -190,6 +190,52 @@
 		)
 	)
 	(sheet
+		(at 102.87 106.68)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "739dee20-c8d3-43e2-932c-991af116c4fc")
+		(property "Sheetname" "Active_Cooling"
+			(at 102.87 105.9684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "08_cooling.kicad_sch"
+			(at 102.87 111.0746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "handheld-gaming-console"
+				(path "/888c448d-6c8e-4815-9453-39981fbb99f0"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 167.64 172.72)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
@@ -277,6 +323,52 @@
 			(project "handheld-gaming-console"
 				(path "/888c448d-6c8e-4815-9453-39981fbb99f0"
 					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 147.32 121.92)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c828beb9-db48-45ca-8daa-8a5b1e99e321")
+		(property "Sheetname" "Debug_and_Testing"
+			(at 147.32 121.2084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "09_debug_test.kicad_sch"
+			(at 147.32 126.3146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "handheld-gaming-console"
+				(path "/888c448d-6c8e-4815-9453-39981fbb99f0"
+					(page "10")
 				)
 			)
 		)
