@@ -2606,6 +2606,12 @@
 		(uuid "cc2261ae-5613-4de3-98e5-ad14faf446e8")
 	)
 	(junction
+		(at 153.67 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7ad8504-044b-4d1b-a263-b5b27096f0eb")
+	)
+	(junction
 		(at 73.66 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3219,6 +3225,26 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 71.12) (xy 153.67 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a47124e1-596c-4ebf-afa8-f53f2001cb12")
+	)
+	(wire
+		(pts
+			(xy 153.67 85.09) (xy 153.67 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa8c4f2f-82d6-4bb8-8fed-93ae01c80201")
+	)
+	(wire
+		(pts
 			(xy 72.39 80.01) (xy 72.39 82.55)
 		)
 		(stroke
@@ -3479,6 +3505,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 85.09) (xy 153.67 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e398021e-5462-48be-9519-3fe87f9ec594")
+	)
+	(wire
+		(pts
 			(xy 74.93 76.2) (xy 73.66 76.2)
 		)
 		(stroke
@@ -3560,6 +3596,30 @@
 		(uuid "00a2249a-4f06-4e95-9437-441872e63415")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 86.7447 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "LCD_BL_PWM"
+		(shape input)
+		(at 154.94 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "026cfbca-e4a6-409f-a41e-e8addb39bd7f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 169.8994 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6593,6 +6653,88 @@
 			(project "handheld-gaming-console"
 				(path "/888c448d-6c8e-4815-9453-39981fbb99f0/4d2c782b-90a8-4f8f-8c5b-e8d56b15747a"
 					(reference "#PWR0147")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 153.67 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dafe6157-33d5-4eeb-a2ca-e918bede7261")
+		(property "Reference" "R71"
+			(at 156.21 78.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 156.21 81.2799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 153.67 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c895c32f-3513-4cfb-8c20-16846ce46aac")
+		)
+		(pin "1"
+			(uuid "5f446cc7-3834-4c09-b2b9-ab9bf4cf7633")
+		)
+		(instances
+			(project "handheld-gaming-console"
+				(path "/888c448d-6c8e-4815-9453-39981fbb99f0/4d2c782b-90a8-4f8f-8c5b-e8d56b15747a"
+					(reference "R71")
 					(unit 1)
 				)
 			)

@@ -402,6 +402,146 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_Small"
 			(pin_numbers
 				(hide yes)
@@ -669,6 +809,12 @@
 		)
 		(uuid "1e4344e5-717a-429c-8e1e-4c0830cf13c3")
 	)
+	(junction
+		(at 66.04 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d17079c1-3c61-4497-b800-983395772367")
+	)
 	(wire
 		(pts
 			(xy 66.04 73.66) (xy 68.58 73.66)
@@ -711,6 +857,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 87.63) (xy 67.31 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29d4d4e4-54ea-49d5-a528-dc40dd0db932")
+	)
+	(wire
+		(pts
 			(xy 93.98 116.84) (xy 93.98 118.11)
 		)
 		(stroke
@@ -731,6 +887,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 99.06) (xy 72.39 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41d5834d-55e6-423a-918a-716d0213fd64")
+	)
+	(wire
+		(pts
 			(xy 68.58 85.09) (xy 68.58 83.82)
 		)
 		(stroke
@@ -748,6 +914,16 @@
 			(type default)
 		)
 		(uuid "594afe3f-9fd8-4300-9af6-827333d84007")
+	)
+	(wire
+		(pts
+			(xy 72.39 99.06) (xy 72.39 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f099125-a915-4533-8a1d-eb426d58c81a")
 	)
 	(wire
 		(pts
@@ -781,6 +957,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 82.55) (xy 66.04 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ff63f3e-6877-44af-94a3-b0d3f6305bfa")
+	)
+	(wire
+		(pts
 			(xy 120.65 104.14) (xy 121.92 104.14)
 		)
 		(stroke
@@ -811,6 +997,16 @@
 	)
 	(wire
 		(pts
+			(xy 72.39 87.63) (xy 67.31 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84f800d1-6008-4c7c-99c4-cb1da0c94220")
+	)
+	(wire
+		(pts
 			(xy 107.95 86.36) (xy 107.95 87.63)
 		)
 		(stroke
@@ -821,7 +1017,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 83.82) (xy 66.04 81.28)
+			(xy 66.04 83.82) (xy 66.04 82.55)
 		)
 		(stroke
 			(width 0)
@@ -958,6 +1154,50 @@
 			(type default)
 		)
 		(uuid "ec37567c-c522-40fa-aa38-14cb81df28d3")
+	)
+	(wire
+		(pts
+			(xy 66.04 82.55) (xy 66.04 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1e86e4e-3f6f-430a-9c40-e8dbc45d14ab")
+	)
+	(wire
+		(pts
+			(xy 72.39 90.17) (xy 72.39 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f521a50c-270f-4f10-8e64-31cc735c60a0")
+	)
+	(global_label "CORE_3V3"
+		(shape input)
+		(at 71.12 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "08b5072a-8c77-45f3-94e6-2df4ee8b03a8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.6401 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "3V3_LCD"
 		(shape input)
@@ -1932,6 +2172,88 @@
 			(project "handheld-gaming-console"
 				(path "/888c448d-6c8e-4815-9453-39981fbb99f0/c828beb9-db48-45ca-8daa-8a5b1e99e321"
 					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 72.39 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "71c8f429-80ac-4dcb-87db-95d5921aedb5")
+		(property "Reference" "R35"
+			(at 74.93 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 74.93 95.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 70.612 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 72.39 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "832f3a59-f228-4219-9ecb-f100423bf6cf")
+		)
+		(pin "2"
+			(uuid "a16feca5-f662-4fc8-a3ad-3370833341a4")
+		)
+		(instances
+			(project "handheld-gaming-console"
+				(path "/888c448d-6c8e-4815-9453-39981fbb99f0/c828beb9-db48-45ca-8daa-8a5b1e99e321"
+					(reference "R35")
 					(unit 1)
 				)
 			)
