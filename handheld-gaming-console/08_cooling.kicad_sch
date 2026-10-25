@@ -1777,7 +1777,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 78.74 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1857,7 +1857,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 97.79 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -1939,7 +1939,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 64.4652 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2021,7 +2021,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 95.25 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -2106,7 +2106,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 72.39 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2266,7 +2266,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 83.312 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -2348,7 +2348,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 53.0352 74.93 0)
 			(hide yes)
 			(show_name no)

@@ -9377,7 +9377,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 120.65 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -9538,7 +9538,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 146.05 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -10232,7 +10232,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 130.81 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -10314,7 +10314,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 146.05 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -10397,7 +10397,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Card:microSD_HC_Hirose_DM3D-SF"
 			(at 184.15 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -11050,7 +11050,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 123.19 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -11130,7 +11130,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 163.83 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11289,7 +11289,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 133.35 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11822,7 +11822,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 124.46 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -12457,7 +12457,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 258.7752 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13175,7 +13175,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 128.778 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -13255,7 +13255,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 252.73 117.348 90)
 			(hide yes)
 			(show_name no)
@@ -13335,7 +13335,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 138.43 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -13493,7 +13493,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 130.81 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -13808,7 +13808,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 252.73 108.458 90)
 			(hide yes)
 			(show_name no)
@@ -14599,7 +14599,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-1000P"
 			(at 49.53 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -14758,7 +14758,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 115.57 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -14838,7 +14838,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 113.03 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -14918,7 +14918,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 151.13 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -14998,7 +14998,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 256.54 90.678 90)
 			(hide yes)
 			(show_name no)
@@ -15789,7 +15789,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 161.29 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -16212,7 +16212,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 111.76 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -16608,7 +16608,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 121.92 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -16688,7 +16688,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 153.67 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -16847,7 +16847,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 113.03 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -16927,7 +16927,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 118.11 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -17164,7 +17164,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 115.57 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -17323,7 +17323,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 147.32 86.36 0)
 			(hide yes)
 			(show_name no)

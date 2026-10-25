@@ -2836,7 +2836,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 78.74 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -2918,7 +2918,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Video:HDMI_A_Contact_Technology_19APL2_Horizontal"
 			(at 92.075 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3286,7 +3286,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 63.5 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3368,7 +3368,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 64.77 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3526,7 +3526,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 74.93 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3608,7 +3608,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 76.2 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -3847,7 +3847,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 73.66 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3927,7 +3927,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 80.01 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4085,7 +4085,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 110.49 42.2148 0)
 			(hide yes)
 			(show_name no)
@@ -4167,7 +4167,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 69.85 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4247,7 +4247,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 67.31 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4406,7 +4406,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
 			(at 101.6 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4487,7 +4487,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 69.85 39.37 0)
 			(hide yes)
 			(show_name no)
