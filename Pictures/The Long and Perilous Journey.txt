@@ -1,0 +1,16 @@
+The Long and Perilous Journey
+
+One day, a happy-go-lucky version of me was looking at some LTT review videos of handheld gaming consoles, and remarked that nah, they’re not good enough, so he decided to build his own.
+
+This handheld gaming console boasts a measly 2 or 4Gb of DDR4, a 1.8GHz quad-core CPU, an ARM Mali-G52 GPU and a 0.8 TOPS AI NPU, all from a snap-on LuckFox Core3566 compute module. 
+
+This comes decked out with 3x USB-A 2.0 ports, 1x USB-C port for 45w (15v 3a) charging and also supports flashing the chip over it. As well as that, it has HDMI output, a headphone jack, and a MicroSD Card slot. 
+
+It has a connector for a built-in MIPI-DSI 15pin touchscreen (I planned for a 800x480 one), and also has a socket for a small speaker, and either build in Wifi/Bluetooth if you buy the compute module with it or Wifi/Bluetooth over USB. It also has a standard 5v connector for a small fan to cool the compute module, and also a UART debug pin header. 
+
+One really important part of this for me is that it has pin headers and lots of empty test pads connected to main interfaces, so you can solder extra upgrades or parts to the PCB and then update the BIOS/firmware.
+
+This has four arrow buttons, A/B/X/Y buttons, R1/R2, L1/L2, and also pin headers to plug in 2 standard analog joysticks (also with R3/L3).
+
+Overall, it’s a decently capable portable versatile computer, although it’s firmware and enclosure still awaits development.
+(And sorry for the misleading title!)

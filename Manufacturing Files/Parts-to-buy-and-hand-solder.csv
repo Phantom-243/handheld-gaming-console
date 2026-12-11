@@ -1,0 +1,9 @@
+Comment,Designator,Footprint,LCSC Part #
+XT30PW-M30.G.Y,J2,Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal,C431092
+DISPLAY MODULE 5V POWER,J9,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,C492401
+Conn_01x06,"J10,J11",Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,C37208
+SPEAKER_OUT,J12,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,C492401
+FAN_5V,J15,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,C492401
+DEBUG_UART,J16,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,C37208
+BATTERY NTC 103AT-2,J17,Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,C173752
+POWER I2C TEST (NO EXTERNAL POWER),J18,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal,C91552
