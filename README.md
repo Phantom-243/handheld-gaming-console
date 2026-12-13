@@ -2,7 +2,8 @@
 
 This is a versatile, feature-packed portable computer, which can be used as a handheld gaming console/portable computer, or a normal desktop computer as well.
 
-![image](path)
+<img width="1044" height="590" alt="3d_PCB" src="https://github.com/user-attachments/assets/38a98642-d2a4-4236-8910-1473722c3999" />
+
 
 ## Specs
 
