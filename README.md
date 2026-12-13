@@ -67,6 +67,8 @@ _Manufacturing Files_ > Gerber, BOM* and CPL
 
 _Pictures_ > Pictures of all schematic pages + Renders of the PCB, as well as pictures of the PCB in the editor
 
+_Cost_BOM.csv_ > Not the manfuacturing BOM, but rather all the parts/components with their prices and purchase links if applicable.
+
 ### *Manufacturing Notes*
 
 When ordering the PCB, I chose green silkscreen, standard assembly time, and importantly, I specified the stackup to JLC04161H-7628. For extra stability, select ±10% impedance control, although I believe that at the current speeds of the signals the board should still operate fine. You also need to make sure to select Epoxy Filled & Capped vias, otherwise the board will most likely be broken of nonfunctional. 
