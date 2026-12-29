@@ -13,13 +13,12 @@ This is a versatile, feature-packed portable computer, which can be used as a ha
 - 3x USB-A 2.0, 1x USB-C (for charging and flashing only), 1x Headphone Jack, 1x HDMI port, 1x MicroSD Card slot
 - Built-in 3w Speaker, Automatically mutes speaker and switches to headphone jack when headphones detected
 - 5200mAh battery supporting 45w USB PD charging 
-- [PARTIAL] Active cooling via a tiny blower fan which will get mounted to a future 3d printed case and blows onto a small heatsink
+- Space for heatsink in enclosure, as well as a port for an optional 5v active cooling fan
 - Lots of cool things like a dedicated switch to switch the chip to recovery mode and pin headers for debugging or modding
 
 ## Why I Made It
 
-[Write about wanting to build something more ambitious than a normal dev board,
-learning PCB design, handheld computers/gaming, your club, IB project, etc.]
+Well I always liked handheld gaming consoles, and I really wanted to play PSP games, except I ran into 2 main issues on my R36s: The performance wasn't good enough for PSP, and the games felt cramped on it's small screen. So I set out to fix those issues with this project, but gradually added more and more features which I thought would be cool until it turned out like this.
 
 ## Current Status
 
@@ -28,7 +27,7 @@ learning PCB design, handheld computers/gaming, your club, IB project, etc.]
 - [x] Gerber and BOM/CSV
 - [x] First prototype ordered
 - [ ] Order and solder through-hole battery conn. and some headers
-- [ ] Order and plug in Core3566 module, display, joysticks, battery, fan, MicroSD card
+- [ ] Order and plug in Core3566 module, display, joysticks, battery, MicroSD card, and others
 - [ ] First power on and hardware test
 - [ ] Write/control firmware and set up Linux or Android
 - [ ] Design 3D case
@@ -49,7 +48,7 @@ Power for power there is a 2-series lithium-ion battery system pack with a 7.4 V
 
 The console supports both a built-in 8ohm ~3W speaker driven by a MAX98357 amplifier and any standard headphones through a 3.5mm headphone jack. The design should automatically route audio away from the speakers to the jack when it detects headphones being plugged in.
 
-You can add active cooling via a 2 pin 5v fan header, although the fan should draw no more than 0.2A or it may not work. My design has a small blower fan which intends to blow air through a small heatsink which is attached to the compute module via a thermal pad, and the fan could be attached to a future 3d-printed enclosure.
+You can add active cooling via a 2 pin 5v fan header, although the fan should draw no more than 0.2A or it may not work. My design/3d enclosure does NOT have a fan as the device should function fine without it, but all the circuits and whatnot are ready for the fan.
 
 There is a power switch (SW19) for the main power rail, and SW1 switches the USB ports from normal use to giving the USB-C port OTG capability, but disabling the 3 USB-A ports. SW2 is a button which pulls nRPIBOOT low, which puts the Core3566 module into a recovery/flash mode. SW3 resets/restarts the RP2040 microcontroller. SW4 is for the RP2040's BOOTSEL, letting you flash it's firmware.
 
@@ -80,4 +79,6 @@ I used several AIs (spread across ChatGPT, Claude, Qwen, GLM, Gemini and DeepSee
 
 ## Current Limitations
 
-There is no enclosure _yet_, and no software or firmware has been written for it yet. Also, the battery for it is functional but not ideal, as it's not a flat 1x4 pack.
+No firmware or software has been made for it, and an enclosure is actively in progress. 
+
+* _Add the how to build part_ 
