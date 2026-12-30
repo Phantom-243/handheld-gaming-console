@@ -73,6 +73,26 @@ _Cost_BOM.csv_ > Not the manfuacturing BOM, but rather all the parts/components 
 
 When ordering the PCB, I chose green silkscreen, standard assembly time, and importantly, I specified the stackup to JLC04161H-7628. For extra stability, select ±10% impedance control, although I believe that at the current speeds of the signals the board should still operate fine. You also need to make sure to select Epoxy Filled & Capped vias, otherwise the board will most likely be broken of nonfunctional. 
 
+## How to Build
+
+- In the manufacturing folder, download the gerber, bom, and cpl files, and upload to the manufacturer (I used JLCPCB)
+- Select specify stackup and choose JLC04161H-7628, impedance control is recommended but I didn't choose it
+- Select epoxy filled and capped vias
+- Select economic one-side assembly, and proceed to upload the bom and cpl
+- Aside from the board, order and hand-solder components in "parts-to-buy-and-hand-solder.csv". This is to save costs, you can add them to the PCB assembly bom and csv if you wish.
+- After soldering the parts and buying all additional components from the main bom, plug in all the parts
+- [put exact 3d file instructions here]
+- Assemble the device
+
+## Software
+
+To get gaming, not done in this projects current state though I will update this, you need to:
+- Configure linux for the Core3566
+- Configure drivers and device trees for the display, USB, audio, power and others
+- Program the RP2040 to read the buttons and joysticks and communicate with linux
+- Configure boot, shutdown/sleep, battery monitoring, temp (or cooling if you add a fan) and power management
+- Integrate emulators, gamepad support and a game launcher
+
 ## AI Use
 
 I used several AIs (spread across ChatGPT, Claude, Qwen, GLM, Gemini and DeepSeek to make free tier usable) to review the schematics for architectural or symbol/footprint issues in depth, and also review the PCB for issues related to noise, interference or inadequate trace thickness. 
