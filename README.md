@@ -99,6 +99,5 @@ I used several AIs (spread across ChatGPT, Claude, Qwen, GLM, Gemini and DeepSee
 
 ## Current Limitations
 
-No firmware or software has been made for it, and an enclosure is actively in progress. 
+No firmware or software has been made for it as of now due to time constraints, and an enclosure is actively in progress. 
 
-* _Add the how to build part_ 
