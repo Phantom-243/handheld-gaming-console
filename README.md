@@ -12,7 +12,7 @@ This is a versatile, feature-packed portable computer, which can be used as a ha
 - Arrow keys, A/B/X/Y, Select/Start, R1/R2/R3, L1/L2/L3, dual analog joysticks
 - 3x USB-A 2.0, 1x USB-C (for charging and flashing only), 1x Headphone Jack, 1x HDMI port, 1x MicroSD Card slot
 - Built-in 3w Speaker, Automatically mutes speaker and switches to headphone jack when headphones detected
-- 5200mAh battery supporting 45w USB PD charging 
+- 7000mAh battery, with the console supporting 45w USB PD charging 
 - Space for heatsink in enclosure, as well as a port for an optional 5v active cooling fan
 - Lots of cool things like a dedicated switch to switch the chip to recovery mode and pin headers for debugging or modding
 
@@ -44,7 +44,7 @@ An onboard RP2040 microcontroller chip is present for the physical gamepad contr
 
 I've added a USB hub so the console has 3 USB-A 2.0 ports, for peripherals and low-power charging. There's also a seperate USB-C connector for 45w PD charging and flashing the compute module. I've also added a UART debug pin header and a button to switch to recovery/flashing mode.
 
-Power for power there is a 2-series lithium-ion battery system pack with a 7.4 V nominal, 8.4 V fully charged 2S pack. The ideal battery pack is a 2S2P 18650 one, i.e., four cells arranged as two parallel cell groups in series. PD is negotiated by an STUSB4500, and a BQ25798 charger/power path controller manages charging and powers the console while external power is connected. The battery interface includes an XT30 male power connector plug and a separate 10 kΩ NTC temperature-sensor connection so the charger can detect an unsafe battery temperature.
+Power for power there is a 2-series lithium-ion battery system pack with a 7.4 V nominal, 8.4 V fully charged 2S pack. The ideal battery pack is a 2S2P 18650 one, i.e., four cells arranged as two parallel cell groups in series. PD is negotiated by an STUSB4500, and a BQ25798 charger/power path controller manages charging and powers the console while external power is connected. The battery interface includes an XT30 male power connector plug and a separate built-in 10 kΩ NTC temperature-sensor connection so the charger can detect an unsafe battery temperature, although usage of that is optional. To save costs, in my build I've chosen a battery without it.
 
 The console supports both a built-in 8ohm ~3W speaker driven by a MAX98357 amplifier and any standard headphones through a 3.5mm headphone jack. The design should automatically route audio away from the speakers to the jack when it detects headphones being plugged in.
 
@@ -79,10 +79,9 @@ When ordering the PCB, I chose green silkscreen, standard assembly time, and imp
 - Select specify stackup and choose JLC04161H-7628, impedance control is recommended but I didn't choose it
 - Select epoxy filled and capped vias
 - Select economic one-side assembly, and proceed to upload the bom and cpl
-- Aside from the board, order and hand-solder components in "parts-to-buy-and-hand-solder.csv". This is to save costs, you can add them to the PCB assembly bom and csv if you wish.
-- After soldering the parts and buying all additional components from the main bom, plug in all the parts
-- [put exact 3d file instructions here]
-- Assemble the device
+- Buy and solder all components in parts-to-buy-and-hand-solder.csv. The designators are included on the csv, so you should know where to solder them.
+- Plug in all the components, such as the screen, battery, speaker, joysticks, etc.
+
 
 ## Software
 
@@ -95,9 +94,9 @@ To get gaming, not done in this projects current state though I will update this
 
 ## AI Use
 
-I used several AIs (spread across ChatGPT, Claude, Qwen, GLM, Gemini and DeepSeek to make free tier usable) to review the schematics for architectural or symbol/footprint issues in depth, and also review the PCB for issues related to noise, interference or inadequate trace thickness. 
+I used several AIs (spread across ChatGPT, Claude, Qwen, GLM, Gemini and DeepSeek to make free tier usable) to review/check the schematics for architectural or symbol/footprint issues in depth, and also review the PCB for issues related to noise, interference or inadequate trace thickness. 
 
 ## Current Limitations
 
-No firmware or software has been made for it as of now due to time constraints, and an enclosure is actively in progress. 
+No firmware or software has been made for it as of now due to time constraints, and I've just started making a basic enclosure
 
